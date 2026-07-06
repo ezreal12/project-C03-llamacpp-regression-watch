@@ -1,4 +1,7 @@
 {
+  "enabledPlugins": {
+    "groundwork@groundwork-marketplace": true
+  },
   "extraKnownMarketplaces": {
     "groundwork-marketplace": {
       "source": {
@@ -6,8 +9,5 @@
         "url": "https://github.com/etr/groundwork-marketplace.git"
       }
     }
-  },
-  "enabledPlugins": {
-    "groundwork@groundwork-marketplace": true
   }
 }
